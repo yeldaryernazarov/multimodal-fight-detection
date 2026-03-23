@@ -1,0 +1,22 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE/system
+.idea/
+.DS_Store
+
+# Local runtime/cache folders
+.torch/
+
+# Model weights/checkpoints (do not push)
+*.pt
+*.pth
+*.ckpt
+*.onnx
